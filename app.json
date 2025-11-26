@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Achievements",
+    "slug": "achievements-expo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "achievements",
+    "platforms": ["ios", "android", "web"],
+    "assetBundlePatterns": ["**/*"]
+  }
+}
